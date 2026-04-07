@@ -1,0 +1,12 @@
+<div class="card">
+    <h3><%= title %></h3>
+    <p>Precio: $<%= price %></p>
+
+    <% if (inStock) { %>
+        <span style="color: green;">Disponible</span>
+    <% } else { %>
+        <span style="color: red;">Agotados</span>
+    <% } %>
+
+    <%- include('./button', { text: "Comprar" }) %>
+</div>
